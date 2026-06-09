@@ -1,0 +1,17 @@
+# 古韵·文心 - 项目依赖
+# 安装命令: pip install -r requirements.txt
+#
+# 注意事项:
+#   1. bitsandbytes 仅支持 Linux/CUDA 环境，Windows 用户可改用标准 AdamW
+#   2. torch 请根据 CUDA 版本选择对应安装命令，见 https://pytorch.org/
+
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+bitsandbytes>=0.41.0
+evaluate>=0.4.0
+sacrebleu>=2.3.0
+tqdm>=4.65.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+numpy>=1.24.0
